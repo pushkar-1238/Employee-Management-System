@@ -1,0 +1,14 @@
+@model EmployeeManagement.Models.Employee
+@{
+    ViewData["Title"] = "Delete Employee";
+}
+
+<h2>Delete</h2>
+
+<p>Are you sure you want to delete <strong>@Model.Name</strong>?</p>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a class="btn btn-secondary" href="/Employees">Cancel</a>
+</form>
